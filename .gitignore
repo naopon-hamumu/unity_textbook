@@ -1,0 +1,36 @@
+# Unity生成ファイル
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ビルド成果物
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# クラッシュログ
+mono_crash.*
+
+# Visual Studio / Rider
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+.vs/
+
+# macOS
+.DS_Store
+
+# JetBrains
+.idea/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+.utmp/
+.vscode/
